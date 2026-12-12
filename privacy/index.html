@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — n8n-statements</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <h1>Privacy policy</h1>
+  <p>Last updated: 2026-12-12</p>
+  <p>n8n-statements is a personal n8n workflow run by its single owner, published as an unverified Google app.</p>
+
+  <h2>Google data the app accesses</h2>
+  <ul>
+    <li>Google Drive: <code>drive.file</code> (non-sensitive), only the specific Drive files used with this app. Uploads the redacted statement PDF to the owner's Drive folder.</li>
+    <li>Google Sheets: <code>spreadsheets</code> (sensitive). Reads existing rows to detect duplicate statements and appends transaction rows to the owner's spreadsheet.</li>
+    <li>Gmail: <code>gmail.send</code> (sensitive). Emails the owner when a run fails.</li>
+  </ul>
+
+  <h2>How data is used and shared</h2>
+  <p>Redacted statement text is processed by Anthropic's API to extract transactions; no Google user data is sent to it.</p>
+  <p>The app's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+  <p>No Google data is shared or sold.</p>
+
+  <h2>Storage</h2>
+  <p>OAuth credentials are stored encrypted in n8n on the owner's Mac.</p>
+  <p>Uploaded files and rows stay in the owner's Google account until the owner deletes them. Statement files are also kept on the owner's Mac.</p>
+  <p>Failed runs, including any spreadsheet rows read during the run, are kept in n8n's local execution log on the owner's Mac until the owner deletes them; successful automatic runs are not kept; manual test runs are kept until the owner deletes them.</p>
+
+  <h2>Revoking access</h2>
+  <p>Revoke access at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</p>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:kennethmasing@gmail.com">kennethmasing@gmail.com</a></p>
+
+  <p><a href="/">Home</a></p>
+</main>
+</body>
+</html>
